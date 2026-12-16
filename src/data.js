@@ -31,7 +31,7 @@ export const projetos = [
     descricao:
       'App de estudos com questões geradas por inteligência artificial, gamificação e treino de inglês.',
     stack: ['Flutter', 'Firebase', 'IA Gemini'],
-    imagem: '/img/mente-afiada.svg',
+    imagem: '/img/mente-afiada.webp',
     link: PLAY_MENTE_AFIADA,
     linkTexto: 'Ver na Google Play',
   },
@@ -41,7 +41,7 @@ export const projetos = [
     descricao:
       'Assistente de compras: bipe o código de barras, informe o preço e veja o total do carrinho antes de chegar ao caixa.',
     stack: ['Flutter', 'Dart'],
-    imagem: '/img/caixazero.svg',
+    imagem: '/img/caixazero.webp',
     link: PLAY_CAIXAZERO,
     linkTexto: 'Ver na Google Play',
   },
