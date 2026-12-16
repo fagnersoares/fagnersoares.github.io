@@ -2,7 +2,7 @@ import { useState } from 'react'
 import Icon from './components/Icon.jsx'
 import WhatsAppButton from './components/WhatsAppButton.jsx'
 import { servicos, projetos, passos } from './data.js'
-import { LINKEDIN_URL, GITHUB_URL, whatsappLink } from './config.js'
+import { LINKEDIN_URL, GITHUB_URL, contatoLink, temWhatsapp } from './config.js'
 
 const links = [
   ['#servicos', 'Serviços'],
@@ -188,9 +188,11 @@ export default function App() {
       <footer className="footer">
         <div className="container">© {new Date().getFullYear()} Fagner Soares · Salvador – BA</div>
       </footer>
-      <a className="whats-float" href={whatsappLink()} target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
-        <Icon name="whatsapp" size={28} />
-      </a>
+      {temWhatsapp && (
+        <a className="whats-float" href={contatoLink()} target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+          <Icon name="whatsapp" size={28} />
+        </a>
+      )}
     </>
   )
 }

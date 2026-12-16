@@ -1,10 +1,12 @@
 import Icon from './Icon.jsx'
-import { whatsappLink } from '../config.js'
+import { contatoLink, temWhatsapp } from '../config.js'
 
-export default function WhatsAppButton({ texto = 'Falar no WhatsApp', grande = false }) {
+export default function WhatsAppButton({ grande = false }) {
+  const texto = temWhatsapp ? 'Falar no WhatsApp' : 'Falar comigo no LinkedIn'
   return (
-    <a className={`btn btn-whats${grande ? ' btn-lg' : ''}`} href={whatsappLink()} target="_blank" rel="noopener noreferrer">
-      <Icon name="whatsapp" size={grande ? 22 : 20} />
+    <a className={`btn ${temWhatsapp ? 'btn-whats' : 'btn-linkedin'}${grande ? ' btn-lg' : ''}`}
+      href={contatoLink()} target="_blank" rel="noopener noreferrer">
+      <Icon name={temWhatsapp ? 'whatsapp' : 'linkedin'} size={grande ? 22 : 20} />
       {texto}
     </a>
   )

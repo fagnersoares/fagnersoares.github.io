@@ -38,7 +38,8 @@ export const projetos = [
   {
     nome: 'CaixaZero',
     tipo: 'App Android · Google Play',
-    descricao: 'App de compras que ajuda a montar a lista e acompanhar quanto você está gastando no mercado.',
+    descricao:
+      'Assistente de compras: bipe o código de barras, informe o preço e veja o total do carrinho antes de chegar ao caixa.',
     stack: ['Flutter', 'Dart'],
     imagem: '/img/caixazero.svg',
     link: PLAY_CAIXAZERO,
