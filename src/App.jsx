@@ -186,7 +186,7 @@ export default function App() {
         <Contato />
       </main>
       <footer className="footer">
-        <div className="container">© {new Date().getFullYear()} Fagner Soares · Salvador – BA</div>
+        <div className="container">© {new Date().getFullYear()} Fagner Soares · Salvador – BA · <a href="/privacidade/">Privacidade</a> · <a href="/exclusao-de-dados/">Exclusão de dados</a></div>
       </footer>
       {temWhatsapp && (
         <a className="whats-float" href={contatoLink()} target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
