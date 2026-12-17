@@ -19,7 +19,7 @@ function Header() {
       <div className="container header-inner">
         <a href="#topo" className="logo" aria-label="Início">
           <span className="logo-mark">FS</span>
-          <span className="logo-text">Fagner Soares</span>
+          <span className="logo-text">Fagner Soares Automação</span>
         </a>
         <button className="menu-btn" aria-label={aberto ? 'Fechar menu' : 'Abrir menu'} aria-expanded={aberto}
           onClick={() => setAberto(!aberto)}>
@@ -186,7 +186,7 @@ export default function App() {
         <Contato />
       </main>
       <footer className="footer">
-        <div className="container">© {new Date().getFullYear()} Fagner Soares · Salvador – BA · <a href="/privacidade/">Privacidade</a> · <a href="/exclusao-de-dados/">Exclusão de dados</a></div>
+        <div className="container">© {new Date().getFullYear()} Fagner Soares Automação · Salvador – BA · <a href="/privacidade/">Privacidade</a> · <a href="/exclusao-de-dados/">Exclusão de dados</a></div>
       </footer>
       {temWhatsapp && (
         <a className="whats-float" href={contatoLink()} target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">

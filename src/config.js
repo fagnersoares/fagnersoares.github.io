@@ -4,7 +4,7 @@
 
 // Número com DDI + DDD, só dígitos. Ex.: 5571988887777
 // Enquanto estiver vazio, os botões de contato levam ao LinkedIn.
-export const WHATSAPP_NUMERO = ''
+export const WHATSAPP_NUMERO = '557192327443'
 
 export const WHATSAPP_MENSAGEM =
   'Olá, Fagner! Vi seu site e quero conversar sobre uma automação ou sistema para o meu negócio.'

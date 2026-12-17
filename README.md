@@ -1,6 +1,6 @@
 # fagnersoares.github.io
 
-Site de portfólio e serviços de **Fagner Soares**: automação e sistemas para pequenos negócios.
+Site de portfólio e serviços de **Fagner Soares Automação**: automação e sistemas para pequenos negócios.
 
 🔗 https://fagnersoares.github.io
 
